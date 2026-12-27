@@ -1,0 +1,1 @@
+"Build a Rest API for a simple banking application with customers, accounts, withdrawal, deposit, transfer. Use language Java, springboot. Use controllers, services, repo pattern. For now hardcode data in repo layer in collections."
